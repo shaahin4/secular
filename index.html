@@ -4,17 +4,170 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>Welcome | Our Project</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #101827, #1e3a5f, #433878);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 850px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 6vw, 48px);
+            margin-bottom: 18px;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #cbd5e1;
+            line-height: 1.7;
+            max-width: 600px;
+            margin: 0 auto 45px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.09);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 18px;
+            padding: 35px 25px;
+            backdrop-filter: blur(12px);
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .card-icon {
+            font-size: 38px;
+            margin-bottom: 18px;
+        }
+
+        .card h2 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #60a5fa;
+            color: #102039;
+            padding: 12px 25px;
+            border-radius: 9px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #93c5fd;
+            transform: scale(1.04);
+        }
+
+        footer {
+            margin-top: 55px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        footer a {
+            color: #93c5fd;
+            text-decoration: none;
+        }
+
+        @media (max-width: 500px) {
+            .subtitle {
+                font-size: 16px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Welcome to Secular Info</h1>
 
-    <h2>Our Pages</h2>
+    <main class="container">
 
-    <ul>
-        <li><a href="privacy.html">Privacy Policy</a></li>
-        <li><a href="rules.html">Rules</a></li>
-    </ul>
+        <div class="logo">✦</div>
+
+        <h1>Welcome to Our Project</h1>
+
+        <p class="subtitle">
+            Thank you for your interest in this great project.
+            We are pleased to share more information with you.
+            Please explore the resources below.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h2>Privacy Policy</h2>
+                <p>
+                    Learn how we collect, use, protect,
+                    and manage your personal information.
+                </p>
+                <a href="privacy.html" class="btn">
+                    View Privacy Policy →
+                </a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📋</div>
+                <h2>Rules & Guidelines</h2>
+                <p>
+                    Read our rules, guidelines, and
+                    important information about the project.
+                </p>
+                <a href="rules.html" class="btn">
+                    View Rules →
+                </a>
+            </div>
+
+        </div>
+
+        <footer>
+            &copy; 2026 Our Project. All rights reserved.
+        </footer>
+
+    </main>
 
 </body>
 </html>
